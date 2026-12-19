@@ -1,0 +1,6 @@
+{
+  "name": "מילון חכם — הכנה לחלק המילולי למבחן מחוננים כיתה ב׳",
+  "description": "אפליקציית תרגול וסימולציות בעברית עם ניקוד לתלמידי כיתה ב׳ לקראת מבחן שלב ב׳ למחוננים: יוצא דופן, השלמת משפטים ויחסי מילים.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
